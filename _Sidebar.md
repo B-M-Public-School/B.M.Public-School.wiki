@@ -1,0 +1,1 @@
+Don't think much to choose the best everyone is the best when given the correct opportunity and time. 
